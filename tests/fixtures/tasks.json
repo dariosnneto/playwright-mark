@@ -1,0 +1,22 @@
+{
+    "success": {
+        "name": "STARTS THE NEW BEGINNING",
+        "is_done": false
+    },
+    "duplicate": {
+        "name": "ITS HAPPENING",
+        "is_done": false
+    },
+    "required": {
+        "name": "",
+        "is_done": false
+    },
+    "update": {
+        "name": "PAY CREDIT CARD INVOICE",
+        "is_done": false
+    },
+    "delete": {
+        "name": "STUDY RUBY",
+        "is_done": false
+    }
+}
